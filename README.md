@@ -21,20 +21,34 @@ Supports common international validations **and** India-specific identifiers —
 
 ## Installation
 
-### Swift Package Manager
+### Xcode
 
-Add the dependency in Xcode (**File → Add Package Dependencies…**) or in `Package.swift`:
+1. **File → Add Package Dependencies…**
+2. Paste: `https://github.com/NikunjBavalava/SwiftValidationKit`
+3. Choose version **Up to Next Major** from `1.0.0`
+4. Add the **SwiftValidationKit** product to your app target
+
+### Package.swift
 
 ```swift
 dependencies: [
     .package(
-        url: "https://github.com/yourname/SwiftValidationKit",
+        url: "https://github.com/NikunjBavalava/SwiftValidationKit.git",
         from: "1.0.0"
     )
 ]
 ```
 
-Then add `SwiftValidationKit` to your target dependencies.
+Then add the product to your target:
+
+```swift
+.target(
+    name: "YourApp",
+    dependencies: [
+        .product(name: "SwiftValidationKit", package: "SwiftValidationKit")
+    ]
+)
+```
 
 ## Quick Start
 
